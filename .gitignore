@@ -1,0 +1,17 @@
+# Virtual environment
+.venv_yolov5/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# YOLOv5 outputs
+runs/
+results/
+
+# Model weights
+*.pt
+
+# Cache
+.cache/

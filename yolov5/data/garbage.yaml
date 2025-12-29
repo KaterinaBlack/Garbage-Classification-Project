@@ -1,0 +1,7 @@
+path: "D:/Мои проекты/Проектная практика/dataset"
+train: "train/images"
+val: "valid/images"
+test: "test/images"
+
+nc: 2
+names: ["not_trash", "trash"]
